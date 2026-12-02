@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the associated manuscript."
+title: "Segmented Linear Spatial Layout: Code and Research Data"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Yixiao
+    orcid: "https://orcid.org/0009-0006-1992-8134"
+  - family-names: Ma
+    given-names: Zhao
+    orcid: "https://orcid.org/0000-0002-3624-6876"
+keywords:
+  - spatial layout optimization
+  - mixed-integer linear programming
+  - adaptive reuse

@@ -1,0 +1,2 @@
+# Optional charts from the archived results. Numeric verification uses only Python standard library.
+matplotlib==3.10.8

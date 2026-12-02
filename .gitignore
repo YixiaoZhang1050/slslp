@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+results/
+.DS_Store
+*.log
+*.lic
+.env
+.env.*

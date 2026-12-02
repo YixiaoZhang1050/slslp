@@ -1,0 +1,36 @@
+{
+  "run_id": "20261111_213139_048599_f7895bcd",
+  "case": "R1",
+  "started": "2026-11-11T21:31:39.048599+08:00",
+  "status": "optimal",
+  "environment": {
+    "python": "3.10.9",
+    "platform": "Windows-10-10.0.26200-SP0"
+  },
+  "input_hash": "9c06e68de9d7cb781fddfe16e9ecc221e6e8fabf31d17afeacd58fffee72b612",
+  "code_hash": "65a4463cc96577214fd187ede6dd34e4b822f0119f46b07b5b6d2631b70d939e",
+  "discretize_s": 0.08865760000117007,
+  "cells": 460,
+  "candidates": 7628,
+  "generation_s": 3.4749403999994684,
+  "extension_s": 0.43631729999833624,
+  "model_build_s": 0.3178576999998768,
+  "variables": 14732,
+  "binary_variables": 7628,
+  "continuous_variables": 7104,
+  "constraints": 19200,
+  "solver_settings": {
+    "time_limit": 45.0,
+    "mip_gap": 0.02,
+    "threads": 1,
+    "seed": 0
+  },
+  "solve_s": 0.9199998378753662,
+  "first_feasible_s": 0.5649998188018799,
+  "bound": 6398.646803276334,
+  "objective": 6322.576619118314,
+  "gap": 0.012031516380204553,
+  "selected": 67,
+  "output_s": 0.02711970000018482,
+  "backend_s": 5.489239900001849
+}
